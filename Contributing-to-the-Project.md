@@ -1,6 +1,6 @@
-# Contributing to C_N_M_T
+# Contributing to C_N_M
 
-There are many ways to contribute to this Card_News_Making_Tool(C_N_M_T) project : submitting pull requests, reporting issues.
+There are many ways to contribute to this Card_News_Maker(C_N_M) project : submitting pull requests, reporting issues.
 
 After forking(or cloning) and building the repo, check out the [Issues](https://github.com/Taewan-P/Card_News_Making_Tool/issues) list. You can find some errors. These errors are good candidates to pick up if you are in this project for the first time.
 
@@ -12,10 +12,7 @@ After forking(or cloning) and building the repo, check out the [Issues](https://
 git clone https://github.com/Taewan-P/Card_News_Making_Tool.git
 ```
 
-### Git
-We prefer `merge`
 
-Most work happens directly on the master branch. 
 
 ### Prerequisites
 
@@ -38,7 +35,3 @@ From Android Studio, you can either press <kbd>F5</kbd> or <kbd>Command</kbd> + 
 We appreciate your localization contributions, either by providing new translations or voting on translations. Feel free to use [Google Translator](translate.google.com) since its translating function is working just great.
 
 
-
-## Discussion Etiquette
-
-In order to keep this project conversation nice and clear, please limit discussion to English. Be nice to others and be considerate to others. You should be professional at all times.
