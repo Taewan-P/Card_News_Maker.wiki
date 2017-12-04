@@ -4,4 +4,4 @@ Welcome to the Card_News_Maker wiki! These pages are primarily intended for thos
 
 Please refer to the side bar for details about this Project.
 
-If you need more information about Card_News_Maker, please contact us by our Community site!
+If you need more information about Card_News_Maker, please contact us by our Community site! (Please see the Feedback Page at our wiki index)
