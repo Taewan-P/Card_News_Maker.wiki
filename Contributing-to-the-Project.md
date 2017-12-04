@@ -12,7 +12,9 @@ After forking(or cloning) and building the repo, check out the [Issues](https://
 git clone https://github.com/Taewan-P/Card_News_Making_Tool.git
 ```
 
+We prefer `merge`
 
+Most work happens directly on the master branch. 
 
 ### Prerequisites
 
