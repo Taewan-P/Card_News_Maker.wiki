@@ -4,7 +4,9 @@ There are many ways to contribute to this Card_News_Making_Tool(C_N_M_T) project
 
 After forking(or cloning) and building the repo, check out the [Issues](https://github.com/Taewan-P/Card_News_Making_Tool/issues) list. You can find some errors. These errors are good candidates to pick up if you are in this project for the first time.
 
-## Getting the sources
+## Build and Run
+
+### Getting the sources
 
 ```
 git clone https://github.com/Taewan-P/Card_News_Making_Tool.git
@@ -24,17 +26,7 @@ git clone https://github.com/Taewan-P/Card_News_Making_Tool.git
 
 ### Build
 
-From Android Studio, you can either press <kbd>F5</kbd>(For Windows) or <kbd>Command</kbd> + <kbd>F9</kbd> (For mac OS X) for building this project.
-
-
-
-
-
-
-
-## Suggestions
-
-We're also intertersted in your feedback for the future of C_N_M_T. You cas submit a suggestion or feature request though the issue tracker. To make this process more effective, you should include specific information to help define them more clearly.
+From Android Studio, you can either press <kbd>F5</kbd> or <kbd>Command</kbd> + <kbd>F9</kbd> for building this project.
 
 
 
